@@ -1,0 +1,137 @@
+{
+  "_about": "2027 9칸(만다라트) 공개 판의 글 한 곳. 한국어(ko) · 영어(en) 짝. 고친 뒤 `node _build/build-2027.mjs`로 2027/index.html · en/2027/index.html을 다시 만든다. kind: q = 아직 정하지 않은 칸(물음표), private = 공개하지 않는 칸. 공개 규칙: 날은 분기만, 사람 이름 · 금액 · 학점 숫자 · 내부 경로는 쓰지 않는다.",
+  "center": {
+    "ko": {
+      "key": "2027",
+      "short": "온톨로지로 나만의 매뉴얼 · 기획은 내가, 작업은 AI로 → 2028 학술제",
+      "line": "2027년, 온톨로지 시스템을 스스로 공부하고 AI와 지식을 공유해 나만의 매뉴얼을 온톨로지 시스템으로 정리한다. 기획은 내가, 작업은 AI로 준비해 4학년 전국 학술제에 제출해서 나간다."
+    },
+    "en": {
+      "key": "2027",
+      "short": "My own manual as an ontology · I plan, AI builds → 2028 academic fair",
+      "line": "In 2027 I'll study ontology systems on my own, share what I know with AI, and organise my own manual as an ontology system. I do the planning and AI does the building, and in my fourth year I'll submit it to a national academic fair."
+    }
+  },
+  "blocks": [
+    {
+      "id": "career",
+      "ko": { "name": "커리어", "sub": "첫 자리는 개발자" },
+      "en": { "name": "Career", "sub": "First job: developer" },
+      "cells": [
+        { "ko": "첫 자리는 개발자 — 개발하며 분석 · 설계를 배운다", "en": "First job as a developer — learn analysis and design while I build" },
+        { "ko": "archi-board가 메인 — 배포하고 움직이게", "en": "archi-board comes first — ship it and keep it running" },
+        { "ko": "끝낸 것은 커리어 로드맵에 — 작은 목표부터 주기적으로", "en": "Finished work goes on the career roadmap — small goals, regularly" },
+        { "ko": "1분기 매듭: CES · IT 기업 탐방 기록 한 장", "en": "Q1 milestone: one page of CES and IT company visit notes" },
+        { "ko": "4분기: 매듭 넷을 포트폴리오 한 곳에 주소로", "en": "Q4: four milestones, each with a link, in one portfolio" },
+        { "ko": "4분기: 가고 싶은 회사 셋 — 하는 일 한 줄씩", "en": "Q4: three companies I want to join — one line each on what they do" },
+        { "ko": "창업동아리 구조로 회사 직무를 먼저 체험한다", "en": "Try real company roles early through a startup club" },
+        { "ko": "1분기 끝: 백엔드 과정의 끝(취업 / 판단) 다시 고르기", "en": "End of Q1: choose again where the backend course leads (a job, or decide then)" }
+      ]
+    },
+    {
+      "id": "study",
+      "ko": { "name": "공부", "sub": "백엔드 · 자격" },
+      "en": { "name": "Study", "sub": "Backend · certificates" },
+      "cells": [
+        { "ko": "1분기: 백엔드 1 · 2단계 (언어 · CS → DB · API)", "en": "Q1: backend stages 1 and 2 (language, CS → DB, API)" },
+        { "ko": "2분기: 3단계 Spring Boot — 캠핑카 서버 + 시험", "en": "Q2: stage 3, Spring Boot — a camper-van server with tests" },
+        { "ko": "3분기: 4단계 배포 — 게시판 서버를 공개 주소로", "en": "Q3: stage 4, deploy — a message-board server at a public URL" },
+        { "ko": "요구 → 명세 → 설계 한 벌 (유스케이스 → ERD)", "en": "One full set: requirements → spec → design (use cases → ERD)" },
+        { "ko": "네트워크관리사 2급 — 2027 공고 뒤 첫 회차", "en": "Network Administrator Level 2 — first exam after the 2027 notice" },
+        { "ko": "리눅스마스터 2급 — 3분기", "en": "Linux Master Level 2 — Q3" },
+        { "ko": "ADsP — 2027 첫 회차", "en": "ADsP (data analytics) — first exam in 2027" },
+        { "ko": "SQLD — 백엔드 2단계 끝난 뒤 첫 회차", "en": "SQLD — first exam after backend stage 2" }
+      ]
+    },
+    {
+      "id": "knowledge",
+      "ko": { "name": "지식", "sub": "기록 · 온톨로지" },
+      "en": { "name": "Knowledge", "sub": "Notes · ontology" },
+      "cells": [
+        { "ko": "매주 한 번 정리 시간", "en": "A weekly review session" },
+        { "ko": "카드의 해석 · 행동을 내 손으로 — 빈 카드부터", "en": "Write each card's meaning and action myself — empty cards first" },
+        { "ko": "AI와 문답으로 내 말로 남기고, 스스로 맞다고 할 때까지", "en": "Q&A with AI until it's in my own words and I'm sure it's right" },
+        { "ko": "온톨로지 책 한 권 고르기 — 『팔란티어 시대가 온다』부터", "en": "Pick one ontology book — starting with a Korean book on Palantir" },
+        { "ko": "내 기록의 온톨로지를 나만의 매뉴얼로 키운다", "en": "Grow the ontology of my notes into my own manual" },
+        { "ko": "archi-board(사용자 시스템 기획) → 온톨로지(사람이 이해하는 내용)", "en": "archi-board (planning systems people use) → ontology (content people understand)" },
+        { "ko": "내 지식을 담은 온톨로지 시스템을 내가 설명한다", "en": "Explain the ontology system that holds my knowledge, myself" },
+        { "ko": "2028 학술제 — 이름 · 내는 것", "en": "2028 academic fair — which one, what to submit", "kind": "q" }
+      ]
+    },
+    {
+      "id": "lead",
+      "ko": { "name": "리더", "sub": "팀장으로 기획" },
+      "en": { "name": "Leading", "sub": "Planning as team lead" },
+      "cells": [
+        { "ko": "2027 공모전 · 경진대회에 팀장으로", "en": "Enter 2027 contests and competitions as team lead" },
+        { "ko": "어느 대회 · 몇 개", "en": "Which contests, how many", "kind": "q" },
+        { "ko": "팀장으로 낸 기획서 · 발표 한 장 → 매듭 재료", "en": "A plan or pitch I led → material for a milestone" },
+        { "ko": "PSM I 한 번 — 4분기", "en": "PSM I once — Q4" },
+        { "ko": "리더 방법론 카드 12장 — 해석 · 행동과 주제 한 줄을 내 손으로", "en": "12 leadership method cards — meaning, action and a one-line theme in my own words" },
+        { "ko": "요구사항을 모아 제안서 — 공공 RFP로 제안 요지 2쪽", "en": "Turn requirements into a proposal — a two-page summary for a public RFP" },
+        { "ko": "창업동아리 · 첫 팀원 — 친구들과 (2분기 모집)", "en": "Startup club and first teammates — with friends (sign-up in Q2)" },
+        { "ko": "4분기: 프로젝트들의 미래 결정", "en": "Q4: decide what happens next to each project" }
+      ]
+    },
+    {
+      "id": "school",
+      "ko": { "name": "학교", "sub": "학교 · 코디세이" },
+      "en": { "name": "School", "sub": "University · Codyssey" },
+      "cells": [
+        { "ko": "학점 — 1 · 2학기 모두 목표를 지킨다", "en": "Grades — hit my target in both semesters" },
+        { "ko": "자격증을 학교 학점과 잇는 길 알아보기", "en": "Look into university credit for certificates" },
+        { "ko": "코디세이 본과정 계속", "en": "Keep going in the Codyssey main course" },
+        { "ko": "1분기: 1학기 수강신청", "en": "Q1: register for spring semester classes" },
+        { "ko": "1분기: 친구들과 학점 정리 — 졸업요건 점검표", "en": "Q1: sort out credits with friends — a graduation checklist" },
+        { "ko": "놓치는 마감 0", "en": "Zero missed deadlines" },
+        { "ko": "시험 4주 전엔 새 일을 시작하지 않는다", "en": "No new projects in the four weeks before exams" },
+        { "ko": "영어 공인 성적 하나 (토익 후보)", "en": "One official English score (TOEIC, maybe)" }
+      ]
+    },
+    {
+      "id": "money",
+      "ko": { "name": "돈", "sub": "생활 · 지원" },
+      "en": { "name": "Money", "sub": "Living · support" },
+      "cells": [
+        { "ko": "장학금 · 지원 제도 챙기기", "en": "Keep track of scholarships and support programmes" },
+        { "kind": "private" },
+        { "ko": "자격 응시료 미리 챙기기", "en": "Plan ahead for exam fees" },
+        { "ko": "창업 지원 공고 확인 — 예비창업패키지 · 창업중심대학 (1분기)", "en": "Check startup support calls — Pre-Startup Package, Startup-Centered University (Q1)" },
+        { "ko": "한 해 쓸 돈(예산)", "en": "Budget for the year", "kind": "q" },
+        { "ko": "한 달 생활비", "en": "Monthly living costs", "kind": "q" },
+        { "ko": "버는 길", "en": "Ways to earn", "kind": "q" },
+        { "ko": "모을 것", "en": "What to save", "kind": "q" }
+      ]
+    },
+    {
+      "id": "people",
+      "ko": { "name": "사람", "sub": "친구들 · 만남" },
+      "en": { "name": "People", "sub": "Friends · meeting people" },
+      "cells": [
+        { "kind": "private" },
+        { "ko": "AI 작업 도구 쓰는 법을 동아리 · 코디세이 사람들 앞에서 발표", "en": "Present how I use AI work tools to my club and Codyssey peers" },
+        { "ko": "도와준 분들께 근황 — 학기마다 한 번", "en": "Update the people who helped me — once a semester" },
+        { "ko": "친구들에게 내 방식을 보여 주고, 각자 워크프로세서를 만들게 돕기", "en": "Show friends how I work and help each build their own work process" },
+        { "ko": "CES 커피챗 — 만난 사람은 링크드인으로 이틀 안", "en": "CES coffee chats — connect on LinkedIn within two days" },
+        { "ko": "만난 사람마다 무슨 이야기를 했는지 적기", "en": "Note what I talked about with each person I meet" },
+        { "ko": "CES 사람 수 목표 (링크드인 · 대화 몇 명)", "en": "CES people goal (LinkedIn, conversations)", "kind": "q" },
+        { "ko": "멘토링 — 2027에도 이어 갈지", "en": "Mentoring — keep it going in 2027", "kind": "q" }
+      ]
+    },
+    {
+      "id": "health",
+      "ko": { "name": "건강", "sub": "몸 · 루틴" },
+      "en": { "name": "Health", "sub": "Body · routine" },
+      "cells": [
+        { "ko": "몸 챙기기", "en": "Look after my body" },
+        { "kind": "private" },
+        { "kind": "private" },
+        { "kind": "private" },
+        { "kind": "private" },
+        { "ko": "바쁠 때도 지킬 최소 루틴 하나", "en": "One minimum routine I keep even when busy" },
+        { "ko": "운동 — 무엇을 · 얼마나", "en": "Exercise — what, how much", "kind": "q" },
+        { "ko": "잠 · 밥 기준", "en": "Sleep and meal standards", "kind": "q" }
+      ]
+    }
+  ]
+}
