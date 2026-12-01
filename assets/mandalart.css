@@ -1,0 +1,96 @@
+/* 2027 9칸(만다라트) 쪽에만 쓰는 꼴. 색 · 글꼴 · 간격은 tokens.css, 위 메뉴 · 맺음은 site.css, 첫 화면은 roadmap.css(r-hero).
+   같이 쓰는 파일은 고치지 않고, 이 파일의 이름은 모두 m- 로 시작한다.
+   결: 판 · 알약 · 1px 테 · 그림자 없음. 칸은 간격(4px)과 한 톤 차이로만 나누고, 블럭 사이는 더 넓게 둔다.
+   자리: 1 왼쪽 위부터 시계 방향 — 1 2 3 / 8 가운데 4 / 7 6 5. 블럭(m-b1 ~ 8)과 칸(m-c1 ~ 8)이 같은 자리 규칙을 쓴다.
+   차례: 첫 화면 → 판 → 블럭 → 칸 → 가운데 블럭 → 어디서 왔나 → 좁은 화면 */
+
+/* ── 첫 화면: 로드맵 r-hero 위에 2027 한 줄과 읽는 법 ── */
+.m-line { margin-top: 32px; max-width: 34ch; font-size: clamp(20px, 1.9vw, 26px); font-weight: 600; line-height: 1.45; }
+.m-hero .r-lede { color: var(--muted); }
+.m-howto { grid-column: 9 / -1; }
+.m-howto h2 { font-size: var(--t-b); line-height: 1.4; }
+.m-howto dl { margin-top: 8px; }
+.m-howto dl > div { display: grid; grid-template-columns: 7.5em minmax(0, 1fr); gap: 4px 16px; padding: 10px 0; align-items: baseline; }
+.m-howto dt { font-weight: 600; }
+.m-howto dd { margin: 0; color: var(--muted); font-size: var(--t-s); line-height: 1.6; }
+:lang(en) .m-howto dl > div { grid-template-columns: 9.5em minmax(0, 1fr); }
+
+/* ── 판: 블럭 9개, 3 × 3 ─────────────────────────── */
+.m-sec { margin-top: clamp(64px, 7vw, 96px); }
+.m-board { --m-bgap: clamp(12px, 1.6vw, 24px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--m-bgap); }
+
+/* 블럭: 칸 9개, 3 × 3. 세 줄은 같은 높이(가장 긴 칸에 맞춤) */
+.m-blk { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(3, 1fr); gap: 4px; min-width: 0; scroll-margin-top: 88px; }
+.m-cells { display: contents; }
+
+/* 자리 (블럭은 판 안에서, 칸은 블럭 안에서) */
+.m-b1, .m-c1 { grid-area: 1 / 1; }
+.m-b2, .m-c2 { grid-area: 1 / 2; }
+.m-b3, .m-c3 { grid-area: 1 / 3; }
+.m-b4, .m-c4 { grid-area: 2 / 3; }
+.m-b5, .m-c5 { grid-area: 3 / 3; }
+.m-b6, .m-c6 { grid-area: 3 / 2; }
+.m-b7, .m-c7 { grid-area: 3 / 1; }
+.m-b8, .m-c8 { grid-area: 2 / 1; }
+.m-mid, .m-key { grid-area: 2 / 2; }
+
+/* ── 칸 ─────────────────────────────────────── */
+.m-c, .m-key { min-width: 0; min-height: 104px; padding: 12px; background: var(--surface); font-size: var(--t-s); line-height: 1.5; text-wrap: pretty; }
+:lang(en) .m-c { overflow-wrap: break-word; }
+
+/* 블럭 가운데: 큰 칸 이름 (한 톤 위, 이름은 글자색 · 굵게) */
+.m-key { margin: 0; background: var(--surface-2); display: flex; flex-direction: column; justify-content: center; gap: 4px; font-weight: 400; text-wrap: balance; }
+.m-key b { font-size: var(--t-b); font-weight: 600; line-height: 1.3; }
+.m-key span { color: var(--muted); }
+
+/* 아직 정하지 않은 칸: 물음표 그대로, 글은 옅게 */
+.m-q { color: var(--muted); }
+.m-qm { display: block; margin-top: 4px; font-size: var(--t-m); font-weight: 600; line-height: 1; color: var(--ink); }
+/* 나만 보는 칸: 면을 빼서 비어 있다는 것만 보인다 */
+.m-priv { background: transparent; color: var(--faint); }
+
+/* ── 가운데 블럭: 2027 한 줄 + 큰 칸 여덟(그 블럭으로 가는 길) ── */
+.m-big { padding: 0; background: var(--surface-2); }
+.m-big a { display: flex; flex-direction: column; justify-content: center; gap: 4px; height: 100%; min-height: 104px; padding: 12px; text-decoration: none; transition: background-color var(--t-fast) var(--ease); }
+.m-big b { font-size: var(--t-b); font-weight: 600; line-height: 1.3; }
+.m-big span { color: var(--muted); }
+.m-big a:hover { background: var(--surface); }
+.m-big a:hover b { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
+.m-big a:focus-visible { outline-offset: -2px; }
+/* 한가운데: 강조 노랑은 "2027" 글자 하나에만 */
+.m-star { background: var(--surface-2); }
+.m-star b { font-size: clamp(28px, 2.4vw, 36px); font-weight: var(--weight-d); line-height: 1; letter-spacing: -0.03em; color: var(--accent); font-variant-numeric: tabular-nums; }
+.m-star span { margin-top: 4px; color: var(--ink); }
+
+/* ── 어디서 왔나: 쪽 끝 한 줄 ───────────────────── */
+.m-from { margin-top: clamp(64px, 7vw, 96px); max-width: 72ch; }
+.m-from h2 { font-size: var(--t-m); line-height: 1.4; }
+.m-from p { margin-top: 12px; color: var(--muted); }
+.m-from .go { color: var(--ink); }
+
+/* ── 좁은 화면 ─────────────────────────────── */
+/* 1080 아래: 가운데 블럭이 맨 위에 넓게, 바깥 블럭 여덟은 두 줄씩 (1 → 8) */
+@media (max-width: 1080px) {
+  .m-howto { grid-column: 1 / -1; }
+  .m-board { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .m-board > .m-blk { grid-area: auto; }
+  .m-board > .m-mid { grid-column: 1 / -1; }
+}
+/* 760 아래: 블럭이 한 줄씩 쌓인다. 블럭 안은 그대로 3 × 3 */
+@media (max-width: 760px) {
+  .m-line { margin-top: 24px; font-size: var(--t-m); }
+  .m-howto dl > div { grid-template-columns: 7em minmax(0, 1fr); }
+  .m-board { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .m-c, .m-key, .m-big a { min-height: 96px; padding: 8px; }
+  .m-big { padding: 0; }
+  .m-star b { font-size: 26px; }
+  .m-qm { font-size: var(--t-b); }
+}
+@media (max-width: 400px) {
+  .m-c, .m-key, .m-big a { font-size: 13px; line-height: 1.45; }
+  .m-key b, .m-big b { font-size: 15px; }
+}
+/* 큰 화면(1081 위): 칸 글을 한 단계 키운다(14 → 15). 폰은 칸이 좁아 14 · 13 */
+@media (min-width: 1081px) {
+  .m-c, .m-key, .m-big a { font-size: 15px; }
+}
