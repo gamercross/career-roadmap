@@ -10,7 +10,7 @@ GitHub Pages: https://gamercross.github.io/career-roadmap/
 
 - `index.html` — 로드맵 페이지 (빌드업 / 목표설정 / 자기분석 / 진로계획 / 경험-역량 매핑 / 정보탐색 / 줄기와 2027 계획 / 근거 / 다음 단계 / 데일리 로그)
 - `assets/roadmap.css` · `assets/roadmap.js` — 로드맵에만 쓰는 꼴, 폰 차례 접기, 데일리 로그
-- `2027/` · `en/2027/` — 2027 9칸(만다라트) 한 판. 글은 `_build/2027-data.json` 한 곳(한국어 · 영어 짝)에 있고, 고친 뒤 `node _build/build-2027.mjs`로 두 쪽을 다시 만든다(바깥 꾸러미 없음). 꼴은 `assets/mandalart.css`, 공유 그림은 `assets/og-2027.jpg` · `og-2027-en.jpg`
+- `2027/` · `en/2027/` — 2027 만다라트(9 × 9 계획표) 한 판. 글은 `_build/2027-data.json` 한 곳(한국어 · 영어 짝)에 있고, 고친 뒤 `node _build/build-2027.mjs`로 두 쪽을 다시 만든다(바깥 꾸러미 없음). 꼴은 `assets/mandalart.css`, 공유 그림은 `assets/og-2027.jpg` · `og-2027-en.jpg`
 - `assets/img/` — 연표 옆 작품 그림 셋(포트폴리오 `assets/img/`에서 그대로 복사)
 - 같이 쓰는 파일(포트폴리오 gamercross.github.io에서 그대로 옮김, 고치지 않음): `assets/tokens.css` · `site.css` · `site.js` · `partials/` · `favicon.svg` · `apple-touch-icon.png` · `_design/DESIGN.md` · `_design/PRODUCT.md`. 포트폴리오 쪽이 바뀌면 다시 옮긴다.
 - 데일리 로그는 이 사이트를 연 브라우저에만 저장된다 (localStorage).
