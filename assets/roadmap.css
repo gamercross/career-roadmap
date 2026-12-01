@@ -18,6 +18,13 @@
 .r-toc a { display: block; padding: 10px 0; text-decoration: none; }
 .r-toc b { font-weight: 600; line-height: 1.4; }
 .r-toc a:hover b { text-decoration: underline; }
+/* 차례의 딸린 줄: 바로 위 구역을 한 장으로 푼 쪽(2027 만다라트)으로 간다. 이 쪽 밖으로 나가는 줄이라 한 칸 들여 쓰고 밑줄을 둔다 — site.css의 .toc a.sub와 같은 꼴 */
+.r-toc a.r-toc-sub { min-height: 44px; padding: 0 0 12px var(--gutter); }
+.r-toc a.r-toc-sub b { text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: color-mix(in srgb, var(--ink) 40%, transparent); transition: text-decoration-color var(--t-fast) var(--ease); }
+.r-toc a.r-toc-sub:hover b { text-decoration-color: var(--ink); }
+.r-toc a.r-toc-sub span { margin-left: 4px; color: var(--faint); font-size: var(--t-s); }
+/* 두 칸 차례(761 ~ 1080px): 딸린 줄이 "줄기와 2027 계획" 오른쪽 칸에 오므로 들여 쓰지 않고 같은 줄에 맞춘다 */
+@media (min-width: 761px) and (max-width: 1080px) { .r-toc a.r-toc-sub { padding: 10px 0; } }
 /* 폰에서만 "차례" 한 줄로 접는다(details · summary). 넓은 화면에서는 늘 펼쳐 두고 summary를 숨긴다(roadmap.js가 open을 맞춤) */
 .r-toc summary { display: none; }
 
