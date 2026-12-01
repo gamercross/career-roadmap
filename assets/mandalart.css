@@ -66,7 +66,8 @@
 .m-from { margin-top: clamp(64px, 7vw, 96px); max-width: 72ch; }
 .m-from h2 { font-size: var(--t-m); line-height: 1.4; }
 .m-from p { margin-top: 12px; color: var(--muted); }
-.m-from .go { color: var(--ink); }
+/* 돌아가는 곳: 쪽 끝의 채운 단추 하나(로드맵 07 묶음으로) */
+.m-from .m-back { margin-top: 24px; }
 
 /* ── 좁은 화면 ─────────────────────────────── */
 /* 1080 아래: 가운데 블럭이 맨 위에 넓게, 바깥 블럭 여덟은 두 줄씩 (1 → 8) */

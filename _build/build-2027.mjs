@@ -32,7 +32,7 @@ const T = {
     qSr: '아직 정하지 않음', priv: '나만 보는 칸',
     fromH: '어디서 왔나',
     from: '칸은 2026년 가을까지 내가 적어 둔 계획 · 기록 · 문답에서 모았고, 일부는 AI가 그 기록을 보고 엮은 초안이다. 2026년 12월 판이고, 칸을 정해 가며 고친다.',
-    back: ['../#s07', '커리어 로드맵 07 · 줄기와 2027 계획으로'],
+    back: ['../#s07', '커리어 로드맵으로 돌아가기'],
     foot: { name: '이재엽', navLabel: '맺음 이동', accLabel: '바깥 계정', nav: [['/#work', '만든 것'], ['/design/', '디자인'], ['/how-i-work/', '일하는 법'], ['/career-roadmap/', '커리어 로드맵']], motto: '<span lang="en">MAKE, FIX, GO HIGH.</span>' },
   },
   en: {
@@ -54,7 +54,7 @@ const T = {
     qSr: 'not decided yet', priv: 'Kept private',
     fromH: 'Where this comes from',
     from: 'The cells come from plans, notes and Q&A I wrote down through autumn 2026; some are drafts AI put together from those notes. This is the December 2026 version, and it changes as I decide the open cells.',
-    back: ['../#s07', 'Career roadmap 07 · The main thread and the 2027 plan'],
+    back: ['../#s07', 'Back to the career roadmap'],
     foot: { name: 'Jae Yeup Lee', navLabel: 'Footer links', accLabel: 'Accounts', nav: [['/en/#work', 'Work'], ['/en/design/', 'Design'], ['/en/how-i-work/', 'How I work'], ['/career-roadmap/en/', 'Career roadmap']], motto: 'MAKE, FIX, GO HIGH.' },
   },
 };
@@ -166,7 +166,7 @@ function page(lang) {
   <section class="m-from" aria-labelledby="from-h" data-reveal>
     <h2 id="from-h">${esc(t.fromH)}</h2>
     <p>${esc(t.from)}</p>
-    <p><a class="go" href="${t.back[0]}">${esc(t.back[1])}</a></p>
+    <p class="m-back"><a class="btn" href="${t.back[0]}">${esc(t.back[1])}</a></p>
   </section>
 
 </main>
