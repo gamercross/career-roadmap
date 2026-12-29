@@ -33,14 +33,14 @@
       "ko": { "name": "공부", "sub": "백엔드 · 자격" },
       "en": { "name": "Study", "sub": "Backend · certificates" },
       "cells": [
-        { "ko": "1분기: 백엔드 1 · 2단계 (언어 · CS → DB · API)", "en": "Q1: backend stages 1 and 2 (language, CS → DB, API)" },
-        { "ko": "2분기: 3단계 Spring Boot — 캠핑카 서버 + 시험", "en": "Q2: stage 3, Spring Boot — a camper-van server with tests" },
-        { "ko": "3분기: 4단계 배포 — 게시판 서버를 공개 주소로", "en": "Q3: stage 4, deploy — a message-board server at a public URL" },
+        { "ko": "1분기: 백엔드 4단계 — 수업에서 모자란 원리 이론 일곱", "en": "Q1: backend stage 4 — seven theory topics my class didn't cover" },
+        { "ko": "Java 수업 학기(확인 뒤): 3단계 Spring Boot — 캠핑카 서버 + 시험", "en": "Java course semester (not set yet): stage 3, Spring Boot — a camper-van server with tests" },
+        { "ko": "게시판 서버를 공개 주소로 — 3단계 끝에 다시 정함", "en": "A message-board server at a public URL — decide again after stage 3", "kind": "q" },
         { "ko": "요구 → 명세 → 설계 한 벌 (유스케이스 → ERD)", "en": "One full set: requirements → spec → design (use cases → ERD)" },
-        { "ko": "네트워크관리사 2급 — 2027 공고 뒤 첫 회차", "en": "Network Administrator Level 2 — first exam after the 2027 notice" },
+        { "ko": "네트워크관리사 2급 — 2분기 (2027 공고 전)", "en": "Network Administrator Level 2 — Q2 (2027 notice not out yet)" },
         { "ko": "리눅스마스터 2급 — 3분기", "en": "Linux Master Level 2 — Q3" },
-        { "ko": "ADsP — 2027 첫 회차", "en": "ADsP (data analytics) — first exam in 2027" },
-        { "ko": "SQLD — 백엔드 2단계 끝난 뒤 첫 회차", "en": "SQLD — first exam after backend stage 2" }
+        { "ko": "ADsP — 어느 회차에 볼지", "en": "ADsP (data analytics) — which exam date", "kind": "q" },
+        { "ko": "SQLD — 3분기", "en": "SQLD (SQL certificate) — Q3" }
       ]
     },
     {
@@ -85,7 +85,7 @@
         { "ko": "1분기: 친구들과 학점 정리 — 졸업요건 점검표", "en": "Q1: sort out credits with friends — a graduation checklist" },
         { "ko": "놓치는 마감 0", "en": "Zero missed deadlines" },
         { "ko": "시험 4주 전엔 새 일을 시작하지 않는다", "en": "No new projects in the four weeks before exams" },
-        { "ko": "영어 공인 성적 하나 (토익 후보)", "en": "One official English score (TOEIC, maybe)" }
+        { "ko": "토익 스피킹 첫 시험 — 4분기", "en": "First TOEIC Speaking test — Q4" }
       ]
     },
     {
